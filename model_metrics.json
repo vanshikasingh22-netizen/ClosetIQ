@@ -1,0 +1,96 @@
+{
+  "dataset_rows_used": 43984,
+  "train_rows": 35187,
+  "test_rows": 8797,
+  "features": [
+    "gender",
+    "masterCategory",
+    "subCategory",
+    "articleType",
+    "baseColour",
+    "season",
+    "year"
+  ],
+  "target": "usage",
+  "supported_classes": [
+    "Casual",
+    "Ethnic",
+    "Formal",
+    "Sports"
+  ],
+  "accuracy": 0.7869728316471525,
+  "macro_f1": 0.7214429600288231,
+  "weighted_f1": 0.8103282352507268,
+  "classification_report": {
+    "Casual": {
+      "precision": 0.9827089337175793,
+      "recall": 0.743351257084726,
+      "f1-score": 0.8464338904517623,
+      "support": 6881.0
+    },
+    "Ethnic": {
+      "precision": 0.8112712975098296,
+      "recall": 0.9641744548286605,
+      "f1-score": 0.8811387900355871,
+      "support": 642.0
+    },
+    "Formal": {
+      "precision": 0.4114441416893733,
+      "recall": 0.9658848614072495,
+      "f1-score": 0.5770700636942675,
+      "support": 469.0
+    },
+    "Sports": {
+      "precision": 0.42592592592592593,
+      "recall": 0.9142857142857143,
+      "f1-score": 0.5811290959336755,
+      "support": 805.0
+    },
+    "accuracy": 0.7869728316471525,
+    "macro avg": {
+      "precision": 0.657837574710677,
+      "recall": 0.8969240719015875,
+      "f1-score": 0.7214429600288231,
+      "support": 8797.0
+    },
+    "weighted avg": {
+      "precision": 0.88879095359039,
+      "recall": 0.7869728316471525,
+      "f1-score": 0.8103282352507268,
+      "support": 8797.0
+    }
+  },
+  "confusion_matrix": [
+    [
+      5115,
+      139,
+      639,
+      988
+    ],
+    [
+      15,
+      619,
+      6,
+      2
+    ],
+    [
+      13,
+      1,
+      453,
+      2
+    ],
+    [
+      62,
+      4,
+      3,
+      736
+    ]
+  ],
+  "class_order": [
+    "Casual",
+    "Ethnic",
+    "Formal",
+    "Sports"
+  ],
+  "note": "Held-out 20% stratified test split. Rare labels with fewer than 100 examples and rows with missing usage were excluded."
+}
